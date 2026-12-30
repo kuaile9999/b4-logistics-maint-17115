@@ -1,0 +1,45 @@
+test_01_seed_schema_and_carriers (test_outputs.FleetMaintainTests.test_01_seed_schema_and_carriers) ... ok
+test_02_list_vehicles_and_filter (test_outputs.FleetMaintainTests.test_02_list_vehicles_and_filter) ... ok
+test_03_get_route_preserves_v1_keys (test_outputs.FleetMaintainTests.test_03_get_route_preserves_v1_keys) ... ok
+test_04_list_routes_filter_by_status (test_outputs.FleetMaintainTests.test_04_list_routes_filter_by_status) ... ok
+test_05_get_and_list_invoices_v1 (test_outputs.FleetMaintainTests.test_05_get_and_list_invoices_v1) ... ok
+test_06_list_sla_rules_v1 (test_outputs.FleetMaintainTests.test_06_list_sla_rules_v1) ... ok
+test_07_list_audit_logs_v1 (test_outputs.FleetMaintainTests.test_07_list_audit_logs_v1) ... ok
+test_08_get_vehicle_certs_read (test_outputs.FleetMaintainTests.test_08_get_vehicle_certs_read) ... ok
+test_09_create_route_rejects_negative_and_zero_freight_fee (test_outputs.FleetMaintainTests.test_09_create_route_rejects_negative_and_zero_freight_fee) ... ok
+test_10_create_route_rejects_non_positive_or_bool_weight (test_outputs.FleetMaintainTests.test_10_create_route_rejects_non_positive_or_bool_weight) ... ok
+test_11_assign_route_blocks_missing_hazmat_cert (test_outputs.FleetMaintainTests.test_11_assign_route_blocks_missing_hazmat_cert) ... ok
+test_12_assign_route_blocks_missing_cold_chain_cert (test_outputs.FleetMaintainTests.test_12_assign_route_blocks_missing_cold_chain_cert) ... ok
+test_13_assign_route_blocks_dual_partial_cert_and_expired_cert (test_outputs.FleetMaintainTests.test_13_assign_route_blocks_dual_partial_cert_and_expired_cert) ... ok
+test_14_cert_cache_invalidation_on_revoke (test_outputs.FleetMaintainTests.test_14_cert_cache_invalidation_on_revoke) ... ok
+test_15_assign_route_preserves_v1_keys_and_updates_capacity (test_outputs.FleetMaintainTests.test_15_assign_route_preserves_v1_keys_and_updates_capacity) ... ok
+test_16_assign_route_rejects_negative_fee_even_if_injected_in_db (test_outputs.FleetMaintainTests.test_16_assign_route_rejects_negative_fee_even_if_injected_in_db) ... ok
+test_17_leg_status_fsm_valid_and_invalid_transitions (test_outputs.FleetMaintainTests.test_17_leg_status_fsm_valid_and_invalid_transitions) ... ok
+test_18_concurrent_12_thread_capacity_reservation_no_overbooking (test_outputs.FleetMaintainTests.test_18_concurrent_12_thread_capacity_reservation_no_overbooking) ... ok
+test_19_normalize_utc_offsets_and_reject_naive (test_outputs.FleetMaintainTests.test_19_normalize_utc_offsets_and_reject_naive) ... ok
+test_20_half_up_div_exact_pennies (test_outputs.FleetMaintainTests.test_20_half_up_div_exact_pennies) ... ok
+test_21_add_sla_rule_normalizes_utc_and_rejects_naive (test_outputs.FleetMaintainTests.test_21_add_sla_rule_normalizes_utc_and_rejects_naive) ... ok
+test_22_add_sla_rule_rejects_out_of_range_bps_or_bool (test_outputs.FleetMaintainTests.test_22_add_sla_rule_rejects_out_of_range_bps_or_bool) ... ok
+test_23_utc_cutoff_skew_across_timezones (test_outputs.FleetMaintainTests.test_23_utc_cutoff_skew_across_timezones) ... ok
+test_24_retroactive_sla_rule_leaves_archived_invoices_immutable (test_outputs.FleetMaintainTests.test_24_retroactive_sla_rule_leaves_archived_invoices_immutable) ... ok
+test_25_update_invoice_rejects_archived (test_outputs.FleetMaintainTests.test_25_update_invoice_rejects_archived) ... ok
+test_26_archive_invoice_workflow_and_double_archive_rejected (test_outputs.FleetMaintainTests.test_26_archive_invoice_workflow_and_double_archive_rejected) ... ok
+test_27_sla_grace_window_boundary_no_penalty (test_outputs.FleetMaintainTests.test_27_sla_grace_window_boundary_no_penalty) ... ok
+test_28_multi_carrier_sla_isolation (test_outputs.FleetMaintainTests.test_28_multi_carrier_sla_isolation) ... ok
+test_29_reassign_route_transfers_capacity_and_updates_carrier (test_outputs.FleetMaintainTests.test_29_reassign_route_transfers_capacity_and_updates_carrier) ... ok
+test_30_reassign_route_enforces_hazmat_and_capacity_gates (test_outputs.FleetMaintainTests.test_30_reassign_route_enforces_hazmat_and_capacity_gates) ... ok
+test_31_reverse_reassignment_restores_original_vehicle_and_capacity (test_outputs.FleetMaintainTests.test_31_reverse_reassignment_restores_original_vehicle_and_capacity) ... ok
+test_32_double_reverse_reassignment_rejected (test_outputs.FleetMaintainTests.test_32_double_reverse_reassignment_rejected) ... ok
+test_33_reverse_reassignment_checks_revoked_cert_on_original_vehicle (test_outputs.FleetMaintainTests.test_33_reverse_reassignment_checks_revoked_cert_on_original_vehicle) ... ok
+test_34_batch_reassign_routes_atomic_success (test_outputs.FleetMaintainTests.test_34_batch_reassign_routes_atomic_success) ... ok
+test_35_batch_reassign_routes_mid_batch_failure_rolls_back_all (test_outputs.FleetMaintainTests.test_35_batch_reassign_routes_mid_batch_failure_rolls_back_all) ... ok
+test_36_audit_chain_valid_after_operations (test_outputs.FleetMaintainTests.test_36_audit_chain_valid_after_operations) ... ok
+test_37_audit_chain_detects_forged_prev_hash_with_recomputed_entry_hash (test_outputs.FleetMaintainTests.test_37_audit_chain_detects_forged_prev_hash_with_recomputed_entry_hash) ... ok
+test_38_audit_chain_detects_tampered_payload_hash (test_outputs.FleetMaintainTests.test_38_audit_chain_detects_tampered_payload_hash) ... ok
+test_39_reassign_rejects_in_transit_and_same_vehicle (test_outputs.FleetMaintainTests.test_39_reassign_rejects_in_transit_and_same_vehicle) ... ok
+test_40_full_three_round_coupled_evolution_workflow (test_outputs.FleetMaintainTests.test_40_full_three_round_coupled_evolution_workflow) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 1.345s
+
+OK

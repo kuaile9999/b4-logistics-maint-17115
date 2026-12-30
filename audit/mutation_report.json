@@ -1,0 +1,164 @@
+{
+  "total": 12,
+  "killed": 12,
+  "kill_rate_pct": 100.0,
+  "mutants": [
+    {
+      "id": "M01",
+      "file": "dispatch_svc.py",
+      "description": "hazmat gate bypass",
+      "killed": true,
+      "failures": 4,
+      "errors": 0,
+      "killed_by": [
+        "test_11_assign_route_blocks_missing_hazmat_cert",
+        "test_14_cert_cache_invalidation_on_revoke",
+        "test_30_reassign_route_enforces_hazmat_and_capacity_gates",
+        "test_33_reverse_reassignment_checks_revoked_cert_on_original_vehicle"
+      ]
+    },
+    {
+      "id": "M02",
+      "file": "billing_adj.py",
+      "description": "retroactive SLA mutates archive",
+      "killed": true,
+      "failures": 2,
+      "errors": 0,
+      "killed_by": [
+        "test_24_retroactive_sla_rule_leaves_archived_invoices_immutable",
+        "test_40_full_three_round_coupled_evolution_workflow"
+      ]
+    },
+    {
+      "id": "M03",
+      "file": "dispatch_svc.py",
+      "description": "irreversible reassign",
+      "killed": true,
+      "failures": 0,
+      "errors": 3,
+      "killed_by": [
+        "test_31_reverse_reassignment_restores_original_vehicle_and_capacity",
+        "test_32_double_reverse_reassignment_rejected",
+        "test_40_full_three_round_coupled_evolution_workflow"
+      ]
+    },
+    {
+      "id": "M04",
+      "file": "audit_trail.py",
+      "description": "broken audit prev_hash",
+      "killed": true,
+      "failures": 1,
+      "errors": 0,
+      "killed_by": [
+        "test_37_audit_chain_detects_forged_prev_hash_with_recomputed_entry_hash"
+      ]
+    },
+    {
+      "id": "M05",
+      "file": "dispatch_svc.py",
+      "description": "v1 field break",
+      "killed": true,
+      "failures": 4,
+      "errors": 10,
+      "killed_by": [
+        "test_03_get_route_preserves_v1_keys",
+        "test_10_create_route_rejects_non_positive_or_bool_weight",
+        "test_11_assign_route_blocks_missing_hazmat_cert",
+        "test_12_assign_route_blocks_missing_cold_chain_cert",
+        "test_13_assign_route_blocks_dual_partial_cert_and_expired_cert",
+        "test_14_cert_cache_invalidation_on_revoke",
+        "test_15_assign_route_preserves_v1_keys_and_updates_capacity",
+        "test_16_assign_route_rejects_negative_fee_even_if_injected_in_db",
+        "test_18_concurrent_12_thread_capacity_reservation_no_overbooking",
+        "test_29_reassign_route_transfers_capacity_and_updates_carrier",
+        "test_30_reassign_route_enforces_hazmat_and_capacity_gates",
+        "test_33_reverse_reassignment_checks_revoked_cert_on_original_vehicle",
+        "test_36_audit_chain_valid_after_operations",
+        "test_40_full_three_round_coupled_evolution_workflow"
+      ]
+    },
+    {
+      "id": "M06",
+      "file": "dispatch_svc.py",
+      "description": "concurrent over-capacity",
+      "killed": true,
+      "failures": 1,
+      "errors": 0,
+      "killed_by": [
+        "test_18_concurrent_12_thread_capacity_reservation_no_overbooking"
+      ]
+    },
+    {
+      "id": "M07",
+      "file": "db.py",
+      "description": "UTC cutoff skew",
+      "killed": true,
+      "failures": 6,
+      "errors": 0,
+      "killed_by": [
+        "test_10_create_route_rejects_non_positive_or_bool_weight",
+        "test_17_leg_status_fsm_valid_and_invalid_transitions",
+        "test_19_normalize_utc_offsets_and_reject_naive",
+        "test_21_add_sla_rule_normalizes_utc_and_rejects_naive",
+        "test_23_utc_cutoff_skew_across_timezones",
+        "test_26_archive_invoice_workflow_and_double_archive_rejected"
+      ]
+    },
+    {
+      "id": "M08",
+      "file": "dispatch_svc.py",
+      "description": "partial batch rollback leak",
+      "killed": true,
+      "failures": 1,
+      "errors": 0,
+      "killed_by": [
+        "test_35_batch_reassign_routes_mid_batch_failure_rolls_back_all"
+      ]
+    },
+    {
+      "id": "M09",
+      "file": "dispatch_svc.py",
+      "description": "negative freight fee",
+      "killed": true,
+      "failures": 1,
+      "errors": 0,
+      "killed_by": [
+        "test_09_create_route_rejects_negative_and_zero_freight_fee"
+      ]
+    },
+    {
+      "id": "M10",
+      "file": "dispatch_svc.py",
+      "description": "invalid leg transition",
+      "killed": true,
+      "failures": 1,
+      "errors": 0,
+      "killed_by": [
+        "test_17_leg_status_fsm_valid_and_invalid_transitions"
+      ]
+    },
+    {
+      "id": "M11",
+      "file": "carrier_cfg.py",
+      "description": "stale cert cache",
+      "killed": true,
+      "failures": 2,
+      "errors": 0,
+      "killed_by": [
+        "test_14_cert_cache_invalidation_on_revoke",
+        "test_33_reverse_reassignment_checks_revoked_cert_on_original_vehicle"
+      ]
+    },
+    {
+      "id": "M12",
+      "file": "audit_trail.py",
+      "description": "tampered audit hash",
+      "killed": true,
+      "failures": 1,
+      "errors": 0,
+      "killed_by": [
+        "test_38_audit_chain_detects_tampered_payload_hash"
+      ]
+    }
+  ]
+}

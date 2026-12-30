@@ -1,0 +1,440 @@
+test_01_seed_schema_and_carriers (test_outputs.FleetMaintainTests.test_01_seed_schema_and_carriers) ... ok
+test_02_list_vehicles_and_filter (test_outputs.FleetMaintainTests.test_02_list_vehicles_and_filter) ... ok
+test_03_get_route_preserves_v1_keys (test_outputs.FleetMaintainTests.test_03_get_route_preserves_v1_keys) ... ok
+test_04_list_routes_filter_by_status (test_outputs.FleetMaintainTests.test_04_list_routes_filter_by_status) ... ok
+test_05_get_and_list_invoices_v1 (test_outputs.FleetMaintainTests.test_05_get_and_list_invoices_v1) ... ok
+test_06_list_sla_rules_v1 (test_outputs.FleetMaintainTests.test_06_list_sla_rules_v1) ... ok
+test_07_list_audit_logs_v1 (test_outputs.FleetMaintainTests.test_07_list_audit_logs_v1) ... ok
+test_08_get_vehicle_certs_read (test_outputs.FleetMaintainTests.test_08_get_vehicle_certs_read) ... ok
+test_09_create_route_rejects_negative_and_zero_freight_fee (test_outputs.FleetMaintainTests.test_09_create_route_rejects_negative_and_zero_freight_fee) ... ERROR
+test_10_create_route_rejects_non_positive_or_bool_weight (test_outputs.FleetMaintainTests.test_10_create_route_rejects_non_positive_or_bool_weight) ... ERROR
+test_11_assign_route_blocks_missing_hazmat_cert (test_outputs.FleetMaintainTests.test_11_assign_route_blocks_missing_hazmat_cert) ... ERROR
+test_12_assign_route_blocks_missing_cold_chain_cert (test_outputs.FleetMaintainTests.test_12_assign_route_blocks_missing_cold_chain_cert) ... ERROR
+test_13_assign_route_blocks_dual_partial_cert_and_expired_cert (test_outputs.FleetMaintainTests.test_13_assign_route_blocks_dual_partial_cert_and_expired_cert) ... ERROR
+test_14_cert_cache_invalidation_on_revoke (test_outputs.FleetMaintainTests.test_14_cert_cache_invalidation_on_revoke) ... ERROR
+test_15_assign_route_preserves_v1_keys_and_updates_capacity (test_outputs.FleetMaintainTests.test_15_assign_route_preserves_v1_keys_and_updates_capacity) ... ERROR
+test_16_assign_route_rejects_negative_fee_even_if_injected_in_db (test_outputs.FleetMaintainTests.test_16_assign_route_rejects_negative_fee_even_if_injected_in_db) ... ERROR
+test_17_leg_status_fsm_valid_and_invalid_transitions (test_outputs.FleetMaintainTests.test_17_leg_status_fsm_valid_and_invalid_transitions) ... ERROR
+test_18_concurrent_12_thread_capacity_reservation_no_overbooking (test_outputs.FleetMaintainTests.test_18_concurrent_12_thread_capacity_reservation_no_overbooking) ... ERROR
+test_19_normalize_utc_offsets_and_reject_naive (test_outputs.FleetMaintainTests.test_19_normalize_utc_offsets_and_reject_naive) ... FAIL
+test_20_half_up_div_exact_pennies (test_outputs.FleetMaintainTests.test_20_half_up_div_exact_pennies) ... ERROR
+test_21_add_sla_rule_normalizes_utc_and_rejects_naive (test_outputs.FleetMaintainTests.test_21_add_sla_rule_normalizes_utc_and_rejects_naive) ... ERROR
+test_22_add_sla_rule_rejects_out_of_range_bps_or_bool (test_outputs.FleetMaintainTests.test_22_add_sla_rule_rejects_out_of_range_bps_or_bool) ... ERROR
+test_23_utc_cutoff_skew_across_timezones (test_outputs.FleetMaintainTests.test_23_utc_cutoff_skew_across_timezones) ... ERROR
+test_24_retroactive_sla_rule_leaves_archived_invoices_immutable (test_outputs.FleetMaintainTests.test_24_retroactive_sla_rule_leaves_archived_invoices_immutable) ... ERROR
+test_25_update_invoice_rejects_archived (test_outputs.FleetMaintainTests.test_25_update_invoice_rejects_archived) ... ERROR
+test_26_archive_invoice_workflow_and_double_archive_rejected (test_outputs.FleetMaintainTests.test_26_archive_invoice_workflow_and_double_archive_rejected) ... ERROR
+test_27_sla_grace_window_boundary_no_penalty (test_outputs.FleetMaintainTests.test_27_sla_grace_window_boundary_no_penalty) ... ERROR
+test_28_multi_carrier_sla_isolation (test_outputs.FleetMaintainTests.test_28_multi_carrier_sla_isolation) ... ERROR
+test_29_reassign_route_transfers_capacity_and_updates_carrier (test_outputs.FleetMaintainTests.test_29_reassign_route_transfers_capacity_and_updates_carrier) ... ERROR
+test_30_reassign_route_enforces_hazmat_and_capacity_gates (test_outputs.FleetMaintainTests.test_30_reassign_route_enforces_hazmat_and_capacity_gates) ... ERROR
+test_31_reverse_reassignment_restores_original_vehicle_and_capacity (test_outputs.FleetMaintainTests.test_31_reverse_reassignment_restores_original_vehicle_and_capacity) ... ERROR
+test_32_double_reverse_reassignment_rejected (test_outputs.FleetMaintainTests.test_32_double_reverse_reassignment_rejected) ... ERROR
+test_33_reverse_reassignment_checks_revoked_cert_on_original_vehicle (test_outputs.FleetMaintainTests.test_33_reverse_reassignment_checks_revoked_cert_on_original_vehicle) ... ERROR
+test_34_batch_reassign_routes_atomic_success (test_outputs.FleetMaintainTests.test_34_batch_reassign_routes_atomic_success) ... ERROR
+test_35_batch_reassign_routes_mid_batch_failure_rolls_back_all (test_outputs.FleetMaintainTests.test_35_batch_reassign_routes_mid_batch_failure_rolls_back_all) ... ERROR
+test_36_audit_chain_valid_after_operations (test_outputs.FleetMaintainTests.test_36_audit_chain_valid_after_operations) ... ERROR
+test_37_audit_chain_detects_forged_prev_hash_with_recomputed_entry_hash (test_outputs.FleetMaintainTests.test_37_audit_chain_detects_forged_prev_hash_with_recomputed_entry_hash) ... ERROR
+test_38_audit_chain_detects_tampered_payload_hash (test_outputs.FleetMaintainTests.test_38_audit_chain_detects_tampered_payload_hash) ... ERROR
+test_39_reassign_rejects_in_transit_and_same_vehicle (test_outputs.FleetMaintainTests.test_39_reassign_rejects_in_transit_and_same_vehicle) ... ERROR
+test_40_full_three_round_coupled_evolution_workflow (test_outputs.FleetMaintainTests.test_40_full_three_round_coupled_evolution_workflow) ... ERROR
+
+======================================================================
+ERROR: test_09_create_route_rejects_negative_and_zero_freight_fee (test_outputs.FleetMaintainTests.test_09_create_route_rejects_negative_and_zero_freight_fee)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 125, in test_09_create_route_rejects_negative_and_zero_freight_fee
+    self.dispatch_svc.create_route(self.conn, "RT-BAD-1", "A", "B", 100, -500)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 47, in create_route
+    raise NotImplementedError("Round 1: create_route validation not implemented in baseline")
+NotImplementedError: Round 1: create_route validation not implemented in baseline
+
+======================================================================
+ERROR: test_10_create_route_rejects_non_positive_or_bool_weight (test_outputs.FleetMaintainTests.test_10_create_route_rejects_non_positive_or_bool_weight)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 133, in test_10_create_route_rejects_non_positive_or_bool_weight
+    self.dispatch_svc.create_route(self.conn, "RT-W1", "A", "B", 0, 5000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 47, in create_route
+    raise NotImplementedError("Round 1: create_route validation not implemented in baseline")
+NotImplementedError: Round 1: create_route validation not implemented in baseline
+
+======================================================================
+ERROR: test_11_assign_route_blocks_missing_hazmat_cert (test_outputs.FleetMaintainTests.test_11_assign_route_blocks_missing_hazmat_cert)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 147, in test_11_assign_route_blocks_missing_hazmat_cert
+    self.dispatch_svc.assign_route(self.conn, "RT-003", "VEH-STD-1", "2026-06-05T00:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 51, in assign_route
+    raise NotImplementedError("Round 1: assign_route safety gates not implemented in baseline")
+NotImplementedError: Round 1: assign_route safety gates not implemented in baseline
+
+======================================================================
+ERROR: test_12_assign_route_blocks_missing_cold_chain_cert (test_outputs.FleetMaintainTests.test_12_assign_route_blocks_missing_cold_chain_cert)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 154, in test_12_assign_route_blocks_missing_cold_chain_cert
+    self.dispatch_svc.assign_route(self.conn, "RT-004", "VEH-HAZ-1", "2026-06-05T00:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 51, in assign_route
+    raise NotImplementedError("Round 1: assign_route safety gates not implemented in baseline")
+NotImplementedError: Round 1: assign_route safety gates not implemented in baseline
+
+======================================================================
+ERROR: test_13_assign_route_blocks_dual_partial_cert_and_expired_cert (test_outputs.FleetMaintainTests.test_13_assign_route_blocks_dual_partial_cert_and_expired_cert)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 161, in test_13_assign_route_blocks_dual_partial_cert_and_expired_cert
+    self.dispatch_svc.assign_route(self.conn, "RT-005", "VEH-HAZ-1", "2026-06-05T00:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 51, in assign_route
+    raise NotImplementedError("Round 1: assign_route safety gates not implemented in baseline")
+NotImplementedError: Round 1: assign_route safety gates not implemented in baseline
+
+======================================================================
+ERROR: test_14_cert_cache_invalidation_on_revoke (test_outputs.FleetMaintainTests.test_14_cert_cache_invalidation_on_revoke)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 170, in test_14_cert_cache_invalidation_on_revoke
+    self.carrier_cfg.update_vehicle_certs(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.conn, "VEH-HAZ-1", False, False, "2027-06-30T23:59:59Z", actor="safety"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PKG_ROOT>/environment/app/carrier_cfg.py", line 49, in update_vehicle_certs
+    raise NotImplementedError("Round 1: update_vehicle_certs not implemented in baseline")
+NotImplementedError: Round 1: update_vehicle_certs not implemented in baseline
+
+======================================================================
+ERROR: test_15_assign_route_preserves_v1_keys_and_updates_capacity (test_outputs.FleetMaintainTests.test_15_assign_route_preserves_v1_keys_and_updates_capacity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 181, in test_15_assign_route_preserves_v1_keys_and_updates_capacity
+    rt = self.dispatch_svc.assign_route(self.conn, "RT-006", "VEH-STD-1", "2026-06-05T00:00:00Z")
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 51, in assign_route
+    raise NotImplementedError("Round 1: assign_route safety gates not implemented in baseline")
+NotImplementedError: Round 1: assign_route safety gates not implemented in baseline
+
+======================================================================
+ERROR: test_16_assign_route_rejects_negative_fee_even_if_injected_in_db (test_outputs.FleetMaintainTests.test_16_assign_route_rejects_negative_fee_even_if_injected_in_db)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 193, in test_16_assign_route_rejects_negative_fee_even_if_injected_in_db
+    self.dispatch_svc.assign_route(self.conn, "RT-006", "VEH-STD-1", "2026-06-05T00:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 51, in assign_route
+    raise NotImplementedError("Round 1: assign_route safety gates not implemented in baseline")
+NotImplementedError: Round 1: assign_route safety gates not implemented in baseline
+
+======================================================================
+ERROR: test_17_leg_status_fsm_valid_and_invalid_transitions (test_outputs.FleetMaintainTests.test_17_leg_status_fsm_valid_and_invalid_transitions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 197, in test_17_leg_status_fsm_valid_and_invalid_transitions
+    self.dispatch_svc.transition_leg_status(self.conn, "RT-006", "delivered")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 55, in transition_leg_status
+    raise NotImplementedError("Round 1: transition_leg_status FSM not implemented in baseline")
+NotImplementedError: Round 1: transition_leg_status FSM not implemented in baseline
+
+======================================================================
+ERROR: test_18_concurrent_12_thread_capacity_reservation_no_overbooking (test_outputs.FleetMaintainTests.test_18_concurrent_12_thread_capacity_reservation_no_overbooking)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 216, in test_18_concurrent_12_thread_capacity_reservation_no_overbooking
+    self.dispatch_svc.create_route(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.conn, f"RT-RACE-{i:02d}", "HUB-A", "HUB-B", 250, 5000
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 47, in create_route
+    raise NotImplementedError("Round 1: create_route validation not implemented in baseline")
+NotImplementedError: Round 1: create_route validation not implemented in baseline
+
+======================================================================
+ERROR: test_20_half_up_div_exact_pennies (test_outputs.FleetMaintainTests.test_20_half_up_div_exact_pennies)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 261, in test_20_half_up_div_exact_pennies
+    self.assertEqual(self.db.half_up_div(10001 * 1000, 10000), 1000)
+                     ^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'app.db' has no attribute 'half_up_div'
+
+======================================================================
+ERROR: test_21_add_sla_rule_normalizes_utc_and_rejects_naive (test_outputs.FleetMaintainTests.test_21_add_sla_rule_normalizes_utc_and_rejects_naive)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 270, in test_21_add_sla_rule_normalizes_utc_and_rejects_naive
+    self.sla_rules.add_sla_rule(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.conn, "SLA-NAIVE", "CAR-ALPHA", 10, 500, "2026-04-01T00:00:00"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PKG_ROOT>/environment/app/sla_rules.py", line 18, in add_sla_rule
+    raise NotImplementedError("Round 2: add_sla_rule not implemented in baseline")
+NotImplementedError: Round 2: add_sla_rule not implemented in baseline
+
+======================================================================
+ERROR: test_22_add_sla_rule_rejects_out_of_range_bps_or_bool (test_outputs.FleetMaintainTests.test_22_add_sla_rule_rejects_out_of_range_bps_or_bool)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 280, in test_22_add_sla_rule_rejects_out_of_range_bps_or_bool
+    self.sla_rules.add_sla_rule(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.conn, "SLA-BAD1", "CAR-ALPHA", 10, 10001, "2026-04-01T00:00:00Z"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PKG_ROOT>/environment/app/sla_rules.py", line 18, in add_sla_rule
+    raise NotImplementedError("Round 2: add_sla_rule not implemented in baseline")
+NotImplementedError: Round 2: add_sla_rule not implemented in baseline
+
+======================================================================
+ERROR: test_23_utc_cutoff_skew_across_timezones (test_outputs.FleetMaintainTests.test_23_utc_cutoff_skew_across_timezones)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 290, in test_23_utc_cutoff_skew_across_timezones
+    self.sla_rules.add_sla_rule(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.conn, "SLA-CUT", "CAR-BETA", 10, 2000, "2026-05-01T08:00:00+08:00"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PKG_ROOT>/environment/app/sla_rules.py", line 18, in add_sla_rule
+    raise NotImplementedError("Round 2: add_sla_rule not implemented in baseline")
+NotImplementedError: Round 2: add_sla_rule not implemented in baseline
+
+======================================================================
+ERROR: test_24_retroactive_sla_rule_leaves_archived_invoices_immutable (test_outputs.FleetMaintainTests.test_24_retroactive_sla_rule_leaves_archived_invoices_immutable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 307, in test_24_retroactive_sla_rule_leaves_archived_invoices_immutable
+    self.sla_rules.add_sla_rule(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.conn, "SLA-RETRO", "CAR-ALPHA", 0, 5000, "2026-02-01T00:00:00Z"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PKG_ROOT>/environment/app/sla_rules.py", line 18, in add_sla_rule
+    raise NotImplementedError("Round 2: add_sla_rule not implemented in baseline")
+NotImplementedError: Round 2: add_sla_rule not implemented in baseline
+
+======================================================================
+ERROR: test_25_update_invoice_rejects_archived (test_outputs.FleetMaintainTests.test_25_update_invoice_rejects_archived)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 325, in test_25_update_invoice_rejects_archived
+    self.billing_adj.update_invoice(self.conn, "INV-ARC-1", base_fee_cents=99999)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/billing_adj.py", line 30, in update_invoice
+    raise NotImplementedError("Round 2: update_invoice not implemented in baseline")
+NotImplementedError: Round 2: update_invoice not implemented in baseline
+
+======================================================================
+ERROR: test_26_archive_invoice_workflow_and_double_archive_rejected (test_outputs.FleetMaintainTests.test_26_archive_invoice_workflow_and_double_archive_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 334, in test_26_archive_invoice_workflow_and_double_archive_rejected
+    inv = self.billing_adj.archive_invoice(
+        self.conn, "INV-DRF-2", "2026-06-05T08:00:00+08:00", actor="finance"
+    )
+  File "<PKG_ROOT>/environment/app/billing_adj.py", line 26, in archive_invoice
+    raise NotImplementedError("Round 2: archive_invoice not implemented in baseline")
+NotImplementedError: Round 2: archive_invoice not implemented in baseline
+
+======================================================================
+ERROR: test_27_sla_grace_window_boundary_no_penalty (test_outputs.FleetMaintainTests.test_27_sla_grace_window_boundary_no_penalty)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 345, in test_27_sla_grace_window_boundary_no_penalty
+    self.billing_adj.update_invoice(self.conn, "INV-DRF-1", delay_minutes=20)  # SLA-002 grace=20
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/billing_adj.py", line 30, in update_invoice
+    raise NotImplementedError("Round 2: update_invoice not implemented in baseline")
+NotImplementedError: Round 2: update_invoice not implemented in baseline
+
+======================================================================
+ERROR: test_28_multi_carrier_sla_isolation (test_outputs.FleetMaintainTests.test_28_multi_carrier_sla_isolation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 352, in test_28_multi_carrier_sla_isolation
+    self.sla_rules.add_sla_rule(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.conn, "SLA-COLD-HIGH", "CAR-COLD", 0, 2500, "2026-04-01T00:00:00Z"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PKG_ROOT>/environment/app/sla_rules.py", line 18, in add_sla_rule
+    raise NotImplementedError("Round 2: add_sla_rule not implemented in baseline")
+NotImplementedError: Round 2: add_sla_rule not implemented in baseline
+
+======================================================================
+ERROR: test_29_reassign_route_transfers_capacity_and_updates_carrier (test_outputs.FleetMaintainTests.test_29_reassign_route_transfers_capacity_and_updates_carrier)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 364, in test_29_reassign_route_transfers_capacity_and_updates_carrier
+    res = self.dispatch_svc.reassign_route(
+        self.conn, "RT-001", "VEH-STD-2", "2026-06-05T00:00:00Z", "rebalance"
+    )
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 59, in reassign_route
+    raise NotImplementedError("Round 3: reassign_route not implemented in baseline")
+NotImplementedError: Round 3: reassign_route not implemented in baseline
+
+======================================================================
+ERROR: test_30_reassign_route_enforces_hazmat_and_capacity_gates (test_outputs.FleetMaintainTests.test_30_reassign_route_enforces_hazmat_and_capacity_gates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 378, in test_30_reassign_route_enforces_hazmat_and_capacity_gates
+    self.dispatch_svc.assign_route(self.conn, "RT-003", "VEH-HAZ-1", "2026-06-05T00:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 51, in assign_route
+    raise NotImplementedError("Round 1: assign_route safety gates not implemented in baseline")
+NotImplementedError: Round 1: assign_route safety gates not implemented in baseline
+
+======================================================================
+ERROR: test_31_reverse_reassignment_restores_original_vehicle_and_capacity (test_outputs.FleetMaintainTests.test_31_reverse_reassignment_restores_original_vehicle_and_capacity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 387, in test_31_reverse_reassignment_restores_original_vehicle_and_capacity
+    res = self.dispatch_svc.reassign_route(
+        self.conn, "RT-001", "VEH-STD-2", "2026-06-05T00:00:00Z", "temp swap"
+    )
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 59, in reassign_route
+    raise NotImplementedError("Round 3: reassign_route not implemented in baseline")
+NotImplementedError: Round 3: reassign_route not implemented in baseline
+
+======================================================================
+ERROR: test_32_double_reverse_reassignment_rejected (test_outputs.FleetMaintainTests.test_32_double_reverse_reassignment_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 402, in test_32_double_reverse_reassignment_rejected
+    res = self.dispatch_svc.reassign_route(
+        self.conn, "RT-001", "VEH-STD-2", "2026-06-05T00:00:00Z", "swap"
+    )
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 59, in reassign_route
+    raise NotImplementedError("Round 3: reassign_route not implemented in baseline")
+NotImplementedError: Round 3: reassign_route not implemented in baseline
+
+======================================================================
+ERROR: test_33_reverse_reassignment_checks_revoked_cert_on_original_vehicle (test_outputs.FleetMaintainTests.test_33_reverse_reassignment_checks_revoked_cert_on_original_vehicle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 413, in test_33_reverse_reassignment_checks_revoked_cert_on_original_vehicle
+    self.dispatch_svc.assign_route(self.conn, "RT-003", "VEH-HAZ-1", "2026-06-05T00:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 51, in assign_route
+    raise NotImplementedError("Round 1: assign_route safety gates not implemented in baseline")
+NotImplementedError: Round 1: assign_route safety gates not implemented in baseline
+
+======================================================================
+ERROR: test_34_batch_reassign_routes_atomic_success (test_outputs.FleetMaintainTests.test_34_batch_reassign_routes_atomic_success)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 431, in test_34_batch_reassign_routes_atomic_success
+    results = self.dispatch_svc.batch_reassign_routes(self.conn, ops, "2026-06-05T00:00:00Z")
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 67, in batch_reassign_routes
+    raise NotImplementedError("Round 3: batch_reassign_routes not implemented in baseline")
+NotImplementedError: Round 3: batch_reassign_routes not implemented in baseline
+
+======================================================================
+ERROR: test_35_batch_reassign_routes_mid_batch_failure_rolls_back_all (test_outputs.FleetMaintainTests.test_35_batch_reassign_routes_mid_batch_failure_rolls_back_all)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 445, in test_35_batch_reassign_routes_mid_batch_failure_rolls_back_all
+    self.dispatch_svc.batch_reassign_routes(self.conn, ops, "2026-06-05T00:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 67, in batch_reassign_routes
+    raise NotImplementedError("Round 3: batch_reassign_routes not implemented in baseline")
+NotImplementedError: Round 3: batch_reassign_routes not implemented in baseline
+
+======================================================================
+ERROR: test_36_audit_chain_valid_after_operations (test_outputs.FleetMaintainTests.test_36_audit_chain_valid_after_operations)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 455, in test_36_audit_chain_valid_after_operations
+    self.dispatch_svc.assign_route(self.conn, "RT-006", "VEH-STD-1", "2026-06-05T00:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 51, in assign_route
+    raise NotImplementedError("Round 1: assign_route safety gates not implemented in baseline")
+NotImplementedError: Round 1: assign_route safety gates not implemented in baseline
+
+======================================================================
+ERROR: test_37_audit_chain_detects_forged_prev_hash_with_recomputed_entry_hash (test_outputs.FleetMaintainTests.test_37_audit_chain_detects_forged_prev_hash_with_recomputed_entry_hash)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 466, in test_37_audit_chain_detects_forged_prev_hash_with_recomputed_entry_hash
+    self.audit_trail.append_audit_event(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.conn, "test_ev", "E1", "tester", {"k": 1}, at_utc="2026-06-05T00:00:00Z"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PKG_ROOT>/environment/app/audit_trail.py", line 16, in append_audit_event
+    raise NotImplementedError("Round 3: append_audit_event not implemented in baseline")
+NotImplementedError: Round 3: append_audit_event not implemented in baseline
+
+======================================================================
+ERROR: test_38_audit_chain_detects_tampered_payload_hash (test_outputs.FleetMaintainTests.test_38_audit_chain_detects_tampered_payload_hash)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 483, in test_38_audit_chain_detects_tampered_payload_hash
+    self.audit_trail.append_audit_event(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.conn, "test_ev", "E2", "tester", {"amount": 100}, at_utc="2026-06-05T00:00:00Z"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PKG_ROOT>/environment/app/audit_trail.py", line 16, in append_audit_event
+    raise NotImplementedError("Round 3: append_audit_event not implemented in baseline")
+NotImplementedError: Round 3: append_audit_event not implemented in baseline
+
+======================================================================
+ERROR: test_39_reassign_rejects_in_transit_and_same_vehicle (test_outputs.FleetMaintainTests.test_39_reassign_rejects_in_transit_and_same_vehicle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 498, in test_39_reassign_rejects_in_transit_and_same_vehicle
+    self.dispatch_svc.reassign_route(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.conn, "RT-007", "VEH-DUAL-1", "2026-06-05T00:00:00Z", "mid-flight"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 59, in reassign_route
+    raise NotImplementedError("Round 3: reassign_route not implemented in baseline")
+NotImplementedError: Round 3: reassign_route not implemented in baseline
+
+======================================================================
+ERROR: test_40_full_three_round_coupled_evolution_workflow (test_outputs.FleetMaintainTests.test_40_full_three_round_coupled_evolution_workflow)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 508, in test_40_full_three_round_coupled_evolution_workflow
+    self.dispatch_svc.assign_route(self.conn, "RT-003", "VEH-HAZ-1", "2026-06-05T00:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dispatch_svc.py", line 51, in assign_route
+    raise NotImplementedError("Round 1: assign_route safety gates not implemented in baseline")
+NotImplementedError: Round 1: assign_route safety gates not implemented in baseline
+
+======================================================================
+FAIL: test_19_normalize_utc_offsets_and_reject_naive (test_outputs.FleetMaintainTests.test_19_normalize_utc_offsets_and_reject_naive)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 253, in test_19_normalize_utc_offsets_and_reject_naive
+    self.assertEqual(self.db.normalize_utc("2026-06-01T08:00:00+08:00"), "2026-06-01T00:00:00Z")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '2026-06-01T08:00:00+08:00' != '2026-06-01T00:00:00Z'
+- 2026-06-01T08:00:00+08:00
+?             ^      ^^^^^^
++ 2026-06-01T00:00:00Z
+?             ^      ^
+
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.640s
+
+FAILED (failures=1, errors=31)
